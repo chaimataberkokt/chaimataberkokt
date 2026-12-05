@@ -1,4 +1,4 @@
-# Hello everyone , I am m Chaima Taberkokt 
+# Hello everyone , I am Chaima Taberkokt 
 
 **Fourth year AI and Data Science student at ENSIA · STEM Mentor at World Learning Algeria**
 
