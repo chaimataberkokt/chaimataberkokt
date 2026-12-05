@@ -2,7 +2,7 @@
 
 **Fourth year AI and Data Science student at ENSIA · STEM Mentor at World Learning Algeria**
 
-Machine Learning · Deep Learning · Explainable AI · Data Analysis
+Machine Learning · Deep Learning · Data Analysis
 
 [![Email](https://img.shields.io/badge/Email-chaima.taberkokt%40ensia.edu.dz-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:chaima.taberkokt@ensia.edu.dz)
 
